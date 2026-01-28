@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration scan="true">
+
+    <!-- Log file location -->
+    <property name="LOG_PATH" value="./logs" />
+
+    <!-- ====================== -->
+    <!-- Console Appender -->
+    <!-- ====================== -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>[start] [%level] [%d{yyyy-MM-dd HH:mm:ss.SSS}] %msg%n[end]%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- ====================== -->
+    <!-- File Appender with Daily Rolling -->
+    <!-- ====================== -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!--file>${LOG_PATH}/Employee_Portal.log</file-->
+
+        <!-- Rolling policy for daily log rotation -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_PATH}/Employee_Portal-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>7</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>[start] [%level] [%d{yyyy-MM-dd HH:mm:ss.SSS}] %msg%n[end]%n</pattern>
+        </encoder>
+
+        <!-- ✅ Custom Filter to ignore lines containing 'CLOB' -->
+        
+    </appender>
+
+    <!-- ====================== -->
+    <!-- Root Logger -->
+    <!-- ====================== -->
+    <root level="DEBUG">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="FILE" />
+    </root>
+
+</configuration>

@@ -1,0 +1,3541 @@
+[start] [INFO] [2026-01-20 09:55:19.828] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 13480 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 09:55:19.835] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 09:55:19.961] The Class-Path manifest attribute in C:\Users\frnav\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.9.0.25.07\ojdbc11-23.9.0.25.07.jar referenced one or more files that do not exist: file:/C:/Users/frnav/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.9.0.25.07/oraclepki.jar
+[end]
+[start] [INFO] [2026-01-20 09:55:19.963] The Class-Path manifest attribute in C:\Users\frnav\.m2\repository\org\apache\opennlp\opennlp-tools\2.3.1\opennlp-tools-2.3.1.jar referenced one or more files that do not exist: file:/C:/Users/frnav/.m2/repository/org/apache/opennlp/opennlp-tools/2.3.1/slf4j-api-1.7.36.jar
+[end]
+[start] [INFO] [2026-01-20 09:55:19.964] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[end]
+[start] [INFO] [2026-01-20 09:55:19.964] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[end]
+[start] [INFO] [2026-01-20 09:55:21.157] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 09:55:21.318] Finished Spring Data repository scanning in 138 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 09:55:22.471] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 09:55:22.498] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 09:55:22.503] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 09:55:22.504] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 09:55:22.606] Root WebApplicationContext: initialization completed in 2641 ms
+[end]
+[start] [INFO] [2026-01-20 09:55:23.104] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 09:55:23.238] HHH000412: Hibernate ORM core version 7.1.8.Final
+[end]
+[start] [INFO] [2026-01-20 09:55:23.987] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 09:55:24.036] HikariPool-1 - Starting...
+[end]
+[start] [INFO] [2026-01-20 09:55:24.730] HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@5505a210
+[end]
+[start] [INFO] [2026-01-20 09:55:24.732] HikariPool-1 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 09:55:25.024] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 09:55:25.059] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 09:55:25.063] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [INFO] [2026-01-20 09:55:26.447] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[end]
+[start] [INFO] [2026-01-20 09:55:43.837] Initialized JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [INFO] [2026-01-20 09:55:43.981] Hibernate is in classpath; If applicable, HQL parser will be used.
+[end]
+[start] [WARN] [2026-01-20 09:55:45.197] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[end]
+[start] [INFO] [2026-01-20 09:55:45.232] Adding welcome page: class path resource [static/index.html]
+[end]
+[start] [INFO] [2026-01-20 09:55:45.840] Starting ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 09:55:45.873] Tomcat started on port 8080 (http) with context path '/'
+[end]
+[start] [INFO] [2026-01-20 09:55:45.887] Started EmployeeManagementSystemApplication in 26.957 seconds (process running for 27.744)
+[end]
+[start] [INFO] [2026-01-20 09:56:05.318] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 09:56:05.320] Initializing Servlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 09:56:05.327] Completed initialization in 7 ms
+[end]
+[start] [DEBUG] [2026-01-20 09:56:17.504] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.user_name=?
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.517] binding parameter (1:VARCHAR) <- [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.571] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.576] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.576] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.578] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.578] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.578] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.580] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.580] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 09:56:17.580] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 09:56:29.843] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.user_name=?
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.847] binding parameter (1:VARCHAR) <- [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.851] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.851] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.851] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.851] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.851] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.853] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.853] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.853] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 09:56:29.853] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 09:56:48.889] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.user_name=?
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.889] binding parameter (1:VARCHAR) <- [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.896] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.897] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.897] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.897] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.897] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.897] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.897] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.899] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 09:56:48.900] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 09:56:49.263] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.271] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.274] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.274] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.274] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.274] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.276] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.276] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.276] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.276] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.276] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.276] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.278] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.278] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.278] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.278] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.278] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.280] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.280] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.280] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.283] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.284] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.284] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.284] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.284] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.284] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.284] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.286] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.286] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.286] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.286] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.288] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.288] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.288] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.288] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.288] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 09:56:49.288] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 09:56:51.662] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.666] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.674] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.678] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.678] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 09:56:51.678] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 09:57:05.112] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.112] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.119] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.119] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.119] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.120] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.120] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.120] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.120] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.122] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.122] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.122] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.122] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.124] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.129] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 09:57:05.129] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 13:03:51.678] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.id=?
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.682] binding parameter (1:INTEGER) <- [27]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.717] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.717] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.717] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.717] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.718] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.718] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.718] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 13:03:51.718] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 13:08:20.077] Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+[end]
+[start] [INFO] [2026-01-20 13:08:20.090] Commencing graceful shutdown. Waiting for active requests to complete
+[end]
+[start] [INFO] [2026-01-20 13:08:20.092] Pausing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:08:20.121] Graceful shutdown complete
+[end]
+[start] [INFO] [2026-01-20 13:08:20.122] Stopping ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:08:20.126] Closing JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [INFO] [2026-01-20 13:08:20.132] HikariPool-1 - Shutdown initiated...
+[end]
+[start] [INFO] [2026-01-20 13:08:20.140] HikariPool-1 - Shutdown completed.
+[end]
+[start] [INFO] [2026-01-20 13:08:20.281] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 13480 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:08:20.281] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 13:08:20.444] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 13:08:20.463] Finished Spring Data repository scanning in 18 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 13:08:20.595] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 13:08:20.595] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:08:20.596] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:08:20.596] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 13:08:20.619] Root WebApplicationContext: initialization completed in 336 ms
+[end]
+[start] [INFO] [2026-01-20 13:08:20.656] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 13:08:20.686] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 13:08:20.687] HikariPool-2 - Starting...
+[end]
+[start] [INFO] [2026-01-20 13:08:20.718] HikariPool-2 - Added connection oracle.jdbc.driver.T4CConnection@61126dc1
+[end]
+[start] [INFO] [2026-01-20 13:08:20.719] HikariPool-2 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 13:08:20.733] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 13:08:20.739] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 13:08:20.740] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [INFO] [2026-01-20 13:08:20.814] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[end]
+[start] [INFO] [2026-01-20 13:08:23.500] Initialized JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [WARN] [2026-01-20 13:08:23.646] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[end]
+[start] [INFO] [2026-01-20 13:08:23.655] Adding welcome page: class path resource [static/index.html]
+[end]
+[start] [INFO] [2026-01-20 13:08:23.788] Starting ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:08:23.792] Tomcat started on port 8080 (http) with context path '/'
+[end]
+[start] [INFO] [2026-01-20 13:08:23.796] Started EmployeeManagementSystemApplication in 3.551 seconds (process running for 11585.653)
+[end]
+[start] [INFO] [2026-01-20 13:08:23.799] Condition evaluation unchanged
+[end]
+[start] [INFO] [2026-01-20 13:08:42.262] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 13:08:42.262] Initializing Servlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 13:08:42.264] Completed initialization in 1 ms
+[end]
+[start] [DEBUG] [2026-01-20 13:08:42.271] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.id=?
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.271] binding parameter (1:INTEGER) <- [27]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 13:08:42.274] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 13:10:01.588] Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[end]
+[start] [INFO] [2026-01-20 13:10:01.590] Commencing graceful shutdown. Waiting for active requests to complete
+[end]
+[start] [INFO] [2026-01-20 13:10:01.591] Pausing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:10:01.612] Graceful shutdown complete
+[end]
+[start] [INFO] [2026-01-20 13:10:01.612] Stopping ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:10:01.613] Closing JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [INFO] [2026-01-20 13:10:01.614] HikariPool-2 - Shutdown initiated...
+[end]
+[start] [INFO] [2026-01-20 13:10:01.622] HikariPool-2 - Shutdown completed.
+[end]
+[start] [INFO] [2026-01-20 13:10:01.696] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 13480 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:10:01.696] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 13:10:01.804] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 13:10:01.819] Finished Spring Data repository scanning in 13 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 13:10:01.881] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 13:10:01.882] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:10:01.882] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:10:01.883] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 13:10:01.902] Root WebApplicationContext: initialization completed in 204 ms
+[end]
+[start] [INFO] [2026-01-20 13:10:01.929] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 13:10:01.945] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 13:10:01.945] HikariPool-3 - Starting...
+[end]
+[start] [INFO] [2026-01-20 13:10:01.994] HikariPool-3 - Added connection oracle.jdbc.driver.T4CConnection@225fede3
+[end]
+[start] [INFO] [2026-01-20 13:10:01.994] HikariPool-3 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 13:10:01.998] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 13:10:02.000] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 13:10:02.000] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [ERROR] [2026-01-20 13:10:02.066] Failed to initialize JPA EntityManagerFactory: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.InstantiationException: Could not instantiate entity 'com.example.Employee_Management.Model.User' due to: null
+[end]
+[start] [WARN] [2026-01-20 13:10:02.067] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.InstantiationException: Could not instantiate entity 'com.example.Employee_Management.Model.User' due to: null
+[end]
+[start] [INFO] [2026-01-20 13:10:02.067] HikariPool-3 - Shutdown initiated...
+[end]
+[start] [INFO] [2026-01-20 13:10:02.070] HikariPool-3 - Shutdown completed.
+[end]
+[start] [INFO] [2026-01-20 13:10:02.070] Stopping service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:10:02.078] 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[end]
+[start] [ERROR] [2026-01-20 13:10:02.096] Application run failed
+[end]
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.InstantiationException: Could not instantiate entity 'com.example.Employee_Management.Model.User' due to: null
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1817)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:966)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1374)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at com.example.Employee_Management.EmployeeManagementSystemApplication.main(EmployeeManagementSystemApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52)
+Caused by: jakarta.persistence.PersistenceException: Unable to build Hibernate SessionFactory  [persistence unit: default] ; nested exception is org.hibernate.InstantiationException: Could not instantiate entity 'com.example.Employee_Management.Model.User' due to: null
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:428)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:409)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813)
+	... 20 common frames omitted
+Caused by: org.hibernate.InstantiationException: Could not instantiate entity 'com.example.Employee_Management.Model.User' due to: null
+	at org.hibernate.metamodel.internal.EntityInstantiatorPojoStandard.instantiate(EntityInstantiatorPojoStandard.java:103)
+	at org.hibernate.engine.internal.UnsavedValueFactory.inferUnsavedIdentifierValue(UnsavedValueFactory.java:55)
+	at org.hibernate.engine.internal.UnsavedValueFactory.getUnsavedIdentifierValue(UnsavedValueFactory.java:40)
+	at org.hibernate.metamodel.mapping.internal.BasicEntityIdentifierMappingImpl.<init>(BasicEntityIdentifierMappingImpl.java:116)
+	at org.hibernate.persister.entity.AbstractEntityPersister.generateIdentifierMapping(AbstractEntityPersister.java:5285)
+	at org.hibernate.persister.entity.AbstractEntityPersister.lambda$prepareMappingModel$15(AbstractEntityPersister.java:4940)
+	at org.hibernate.metamodel.mapping.internal.MappingModelCreationProcess.processSubPart(MappingModelCreationProcess.java:173)
+	at org.hibernate.persister.entity.AbstractEntityPersister.prepareMappingModel(AbstractEntityPersister.java:4939)
+	at org.hibernate.persister.entity.AbstractEntityPersister.initializeSpecialAttributeMappings(AbstractEntityPersister.java:4803)
+	at org.hibernate.persister.entity.AbstractEntityPersister.prepareMappings(AbstractEntityPersister.java:4784)
+	at org.hibernate.persister.entity.AbstractEntityPersister.prepareMappingModel(AbstractEntityPersister.java:4752)
+	at org.hibernate.metamodel.mapping.internal.MappingModelCreationProcess.execute(MappingModelCreationProcess.java:88)
+	at org.hibernate.metamodel.mapping.internal.MappingModelCreationProcess.process(MappingModelCreationProcess.java:43)
+	at org.hibernate.metamodel.model.domain.internal.MappingMetamodelImpl.finishInitialization(MappingMetamodelImpl.java:169)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:310)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:436)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1459)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:433)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:416)
+	... 24 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.hibernate.metamodel.internal.EntityInstantiatorPojoStandard.instantiate(EntityInstantiatorPojoStandard.java:100)
+	... 43 common frames omitted
+Caused by: java.lang.Error: Unresolved compilation problem: 
+	Syntax error, insert ")" to complete Modifiers
+
+	at com.example.Employee_Management.Model.User.<init>(User.java:18)
+	... 49 common frames omitted
+[start] [INFO] [2026-01-20 13:10:11.691] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 13480 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:10:11.691] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 13:10:11.880] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 13:10:11.902] Finished Spring Data repository scanning in 16 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 13:10:11.997] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 13:10:12.000] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:10:12.000] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:10:12.000] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 13:10:12.027] Root WebApplicationContext: initialization completed in 332 ms
+[end]
+[start] [INFO] [2026-01-20 13:10:12.064] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 13:10:12.093] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 13:10:12.095] HikariPool-4 - Starting...
+[end]
+[start] [INFO] [2026-01-20 13:10:12.130] HikariPool-4 - Added connection oracle.jdbc.driver.T4CConnection@68f3a92c
+[end]
+[start] [INFO] [2026-01-20 13:10:12.130] HikariPool-4 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 13:10:12.139] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 13:10:12.142] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 13:10:12.143] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [INFO] [2026-01-20 13:10:12.281] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[end]
+[start] [INFO] [2026-01-20 13:10:12.874] Initialized JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [WARN] [2026-01-20 13:10:13.071] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[end]
+[start] [INFO] [2026-01-20 13:10:13.088] Adding welcome page: class path resource [static/index.html]
+[end]
+[start] [INFO] [2026-01-20 13:10:13.215] Starting ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:10:13.223] Tomcat started on port 8080 (http) with context path '/'
+[end]
+[start] [INFO] [2026-01-20 13:10:13.227] Started EmployeeManagementSystemApplication in 1.599 seconds (process running for 11695.084)
+[end]
+[start] [INFO] [2026-01-20 13:10:13.229] Condition evaluation unchanged
+[end]
+[start] [INFO] [2026-01-20 13:10:30.117] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 13:10:30.117] Initializing Servlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 13:10:30.118] Completed initialization in 1 ms
+[end]
+[start] [DEBUG] [2026-01-20 13:10:30.125] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.id=?
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.126] binding parameter (1:INTEGER) <- [27]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 13:10:30.130] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 13:12:36.328] Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[end]
+[start] [INFO] [2026-01-20 13:12:36.330] Commencing graceful shutdown. Waiting for active requests to complete
+[end]
+[start] [INFO] [2026-01-20 13:12:36.330] Pausing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:12:36.352] Graceful shutdown complete
+[end]
+[start] [INFO] [2026-01-20 13:12:36.352] Stopping ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:12:36.353] Closing JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [INFO] [2026-01-20 13:12:36.354] HikariPool-4 - Shutdown initiated...
+[end]
+[start] [INFO] [2026-01-20 13:12:36.361] HikariPool-4 - Shutdown completed.
+[end]
+[start] [INFO] [2026-01-20 13:12:36.428] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 13480 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:12:36.428] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 13:12:36.533] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 13:12:36.546] Finished Spring Data repository scanning in 12 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 13:12:36.626] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 13:12:36.628] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:12:36.628] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:12:36.628] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 13:12:36.650] Root WebApplicationContext: initialization completed in 220 ms
+[end]
+[start] [INFO] [2026-01-20 13:12:36.681] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 13:12:36.716] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 13:12:36.717] HikariPool-5 - Starting...
+[end]
+[start] [INFO] [2026-01-20 13:12:36.777] HikariPool-5 - Added connection oracle.jdbc.driver.T4CConnection@350d8661
+[end]
+[start] [INFO] [2026-01-20 13:12:36.777] HikariPool-5 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 13:12:36.780] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 13:12:36.781] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 13:12:36.781] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [INFO] [2026-01-20 13:12:36.881] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[end]
+[start] [INFO] [2026-01-20 13:12:37.089] Initialized JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [WARN] [2026-01-20 13:12:37.257] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[end]
+[start] [INFO] [2026-01-20 13:12:37.266] Adding welcome page: class path resource [static/index.html]
+[end]
+[start] [INFO] [2026-01-20 13:12:37.355] Starting ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:12:37.359] Tomcat started on port 8080 (http) with context path '/'
+[end]
+[start] [INFO] [2026-01-20 13:12:37.363] Started EmployeeManagementSystemApplication in 0.956 seconds (process running for 11839.221)
+[end]
+[start] [INFO] [2026-01-20 13:12:37.363] Condition evaluation unchanged
+[end]
+[start] [INFO] [2026-01-20 13:12:49.462] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 15176 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:12:49.466] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 13:12:49.523] The Class-Path manifest attribute in C:\Users\frnav\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.9.0.25.07\ojdbc11-23.9.0.25.07.jar referenced one or more files that do not exist: file:/C:/Users/frnav/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.9.0.25.07/oraclepki.jar
+[end]
+[start] [INFO] [2026-01-20 13:12:49.524] The Class-Path manifest attribute in C:\Users\frnav\.m2\repository\org\apache\opennlp\opennlp-tools\2.3.1\opennlp-tools-2.3.1.jar referenced one or more files that do not exist: file:/C:/Users/frnav/.m2/repository/org/apache/opennlp/opennlp-tools/2.3.1/slf4j-api-1.7.36.jar
+[end]
+[start] [INFO] [2026-01-20 13:12:49.524] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[end]
+[start] [INFO] [2026-01-20 13:12:49.524] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[end]
+[start] [INFO] [2026-01-20 13:12:50.152] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 13:12:50.215] Finished Spring Data repository scanning in 53 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 13:12:50.785] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 13:12:50.798] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:12:50.799] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:12:50.800] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 13:12:50.857] Root WebApplicationContext: initialization completed in 1333 ms
+[end]
+[start] [INFO] [2026-01-20 13:12:51.148] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 13:12:51.220] HHH000412: Hibernate ORM core version 7.1.8.Final
+[end]
+[start] [INFO] [2026-01-20 13:12:51.695] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 13:12:51.728] HikariPool-1 - Starting...
+[end]
+[start] [INFO] [2026-01-20 13:12:52.092] HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@be7c0ce
+[end]
+[start] [INFO] [2026-01-20 13:12:52.093] HikariPool-1 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 13:12:52.292] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 13:12:52.318] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 13:12:52.320] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [INFO] [2026-01-20 13:12:53.230] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[end]
+[start] [INFO] [2026-01-20 13:12:53.455] Initialized JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [INFO] [2026-01-20 13:12:53.560] Hibernate is in classpath; If applicable, HQL parser will be used.
+[end]
+[start] [WARN] [2026-01-20 13:12:54.232] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[end]
+[start] [INFO] [2026-01-20 13:12:54.249] Adding welcome page: class path resource [static/index.html]
+[end]
+[start] [INFO] [2026-01-20 13:12:54.590] Starting ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:12:54.613] Tomcat started on port 8080 (http) with context path '/'
+[end]
+[start] [INFO] [2026-01-20 13:12:54.621] Started EmployeeManagementSystemApplication in 5.679 seconds (process running for 6.139)
+[end]
+[start] [INFO] [2026-01-20 13:17:14.723] Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[end]
+[start] [INFO] [2026-01-20 13:17:14.730] Commencing graceful shutdown. Waiting for active requests to complete
+[end]
+[start] [INFO] [2026-01-20 13:17:14.732] Pausing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:17:14.756] Graceful shutdown complete
+[end]
+[start] [INFO] [2026-01-20 13:17:14.756] Stopping ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:17:14.759] Closing JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [INFO] [2026-01-20 13:17:14.762] HikariPool-1 - Shutdown initiated...
+[end]
+[start] [INFO] [2026-01-20 13:17:14.771] HikariPool-1 - Shutdown completed.
+[end]
+[start] [INFO] [2026-01-20 13:17:14.845] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 15176 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:17:14.846] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [WARN] [2026-01-20 13:17:14.968] Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalStateException: Error processing condition on org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration.propertySourcesPlaceholderConfigurer
+[end]
+[start] [INFO] [2026-01-20 13:17:14.971] 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[end]
+[start] [ERROR] [2026-01-20 13:17:14.988] Application run failed
+[end]
+java.lang.IllegalStateException: Error processing condition on org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration.propertySourcesPlaceholderConfigurer
+	at org.springframework.boot.autoconfigure.condition.SpringBootCondition.matches(SpringBootCondition.java:60)
+	at org.springframework.context.annotation.ConditionEvaluator.shouldSkip(ConditionEvaluator.java:100)
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForBeanMethod(ConfigurationClassBeanDefinitionReader.java:196)
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForConfigurationClass(ConfigurationClassBeanDefinitionReader.java:148)
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitions(ConfigurationClassBeanDefinitionReader.java:124)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:454)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:306)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:784)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:602)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1374)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at com.example.Employee_Management.EmployeeManagementSystemApplication.main(EmployeeManagementSystemApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52)
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [com.example.Employee_Management.config.SecurityConfig] from ClassLoader [org.springframework.boot.devtools.restart.classloader.RestartClassLoader@43df90ee]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:483)
+	at org.springframework.util.ReflectionUtils.doWithMethods(ReflectionUtils.java:360)
+	at org.springframework.util.ReflectionUtils.getUniqueDeclaredMethods(ReflectionUtils.java:417)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.lambda$getTypeForFactoryMethod$0(AbstractAutowireCapableBeanFactory.java:750)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryMethod(AbstractAutowireCapableBeanFactory.java:749)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineTargetType(AbstractAutowireCapableBeanFactory.java:683)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.predictBeanType(AbstractAutowireCapableBeanFactory.java:655)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isFactoryBean(AbstractBeanFactory.java:1699)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:632)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:604)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:589)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.collectBeanDefinitionsForType(OnBeanCondition.java:331)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.getBeanDefinitionsForType(OnBeanCondition.java:323)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.getMatchingBeans(OnBeanCondition.java:221)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.evaluateConditionalOnMissingBean(OnBeanCondition.java:204)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.getMatchOutcome(OnBeanCondition.java:149)
+	at org.springframework.boot.autoconfigure.condition.SpringBootCondition.matches(SpringBootCondition.java:47)
+	... 22 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: HttpSecurity
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3402)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2504)
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:465)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: HttpSecurity
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:467)
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:123)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 43 common frames omitted
+[start] [INFO] [2026-01-20 13:17:53.929] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 15176 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:17:53.929] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [WARN] [2026-01-20 13:17:54.008] Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalStateException: Error processing condition on org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration.propertySourcesPlaceholderConfigurer
+[end]
+[start] [INFO] [2026-01-20 13:17:54.009] 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[end]
+[start] [ERROR] [2026-01-20 13:17:54.011] Application run failed
+[end]
+java.lang.IllegalStateException: Error processing condition on org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration.propertySourcesPlaceholderConfigurer
+	at org.springframework.boot.autoconfigure.condition.SpringBootCondition.matches(SpringBootCondition.java:60)
+	at org.springframework.context.annotation.ConditionEvaluator.shouldSkip(ConditionEvaluator.java:100)
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForBeanMethod(ConfigurationClassBeanDefinitionReader.java:196)
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForConfigurationClass(ConfigurationClassBeanDefinitionReader.java:148)
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitions(ConfigurationClassBeanDefinitionReader.java:124)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:454)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:306)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:784)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:602)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1374)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at com.example.Employee_Management.EmployeeManagementSystemApplication.main(EmployeeManagementSystemApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52)
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [com.example.Employee_Management.config.SecurityConfig] from ClassLoader [org.springframework.boot.devtools.restart.classloader.RestartClassLoader@66a777d6]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:483)
+	at org.springframework.util.ReflectionUtils.doWithMethods(ReflectionUtils.java:360)
+	at org.springframework.util.ReflectionUtils.getUniqueDeclaredMethods(ReflectionUtils.java:417)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.lambda$getTypeForFactoryMethod$0(AbstractAutowireCapableBeanFactory.java:750)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryMethod(AbstractAutowireCapableBeanFactory.java:749)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineTargetType(AbstractAutowireCapableBeanFactory.java:683)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.predictBeanType(AbstractAutowireCapableBeanFactory.java:655)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isFactoryBean(AbstractBeanFactory.java:1699)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:632)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:604)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:589)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.collectBeanDefinitionsForType(OnBeanCondition.java:331)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.getBeanDefinitionsForType(OnBeanCondition.java:323)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.getMatchingBeans(OnBeanCondition.java:221)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.evaluateConditionalOnMissingBean(OnBeanCondition.java:204)
+	at org.springframework.boot.autoconfigure.condition.OnBeanCondition.getMatchOutcome(OnBeanCondition.java:149)
+	at org.springframework.boot.autoconfigure.condition.SpringBootCondition.matches(SpringBootCondition.java:47)
+	... 22 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: HttpSecurity
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3402)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2504)
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:465)
+	... 39 common frames omitted
+Caused by: java.lang.ClassNotFoundException: HttpSecurity
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:467)
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:123)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 43 common frames omitted
+[start] [INFO] [2026-01-20 13:18:49.313] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 15176 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:18:49.313] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 13:18:49.437] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 13:18:49.464] Finished Spring Data repository scanning in 25 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 13:18:49.574] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 13:18:49.574] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:18:49.575] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:18:49.575] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 13:18:49.601] Root WebApplicationContext: initialization completed in 286 ms
+[end]
+[start] [INFO] [2026-01-20 13:18:49.664] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 13:18:49.706] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 13:18:49.707] HikariPool-2 - Starting...
+[end]
+[start] [INFO] [2026-01-20 13:18:49.787] HikariPool-2 - Added connection oracle.jdbc.driver.T4CConnection@d8ca63d
+[end]
+[start] [INFO] [2026-01-20 13:18:49.787] HikariPool-2 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 13:18:49.793] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 13:18:49.796] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 13:18:49.796] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [INFO] [2026-01-20 13:18:49.899] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[end]
+[start] [INFO] [2026-01-20 13:18:50.336] Initialized JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [WARN] [2026-01-20 13:18:50.479] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[end]
+[start] [INFO] [2026-01-20 13:18:50.488] Adding welcome page: class path resource [static/index.html]
+[end]
+[start] [INFO] [2026-01-20 13:18:50.568] Starting ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:18:50.574] Tomcat started on port 8080 (http) with context path '/'
+[end]
+[start] [INFO] [2026-01-20 13:18:50.578] Started EmployeeManagementSystemApplication in 1.287 seconds (process running for 362.096)
+[end]
+[start] [INFO] [2026-01-20 13:18:50.580] Condition evaluation unchanged
+[end]
+[start] [INFO] [2026-01-20 13:18:58.019] Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[end]
+[start] [INFO] [2026-01-20 13:18:58.020] Commencing graceful shutdown. Waiting for active requests to complete
+[end]
+[start] [INFO] [2026-01-20 13:18:58.020] Pausing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.046] Graceful shutdown complete
+[end]
+[start] [INFO] [2026-01-20 13:18:58.047] Stopping ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.049] Closing JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [INFO] [2026-01-20 13:18:58.050] HikariPool-2 - Shutdown initiated...
+[end]
+[start] [INFO] [2026-01-20 13:18:58.056] HikariPool-2 - Shutdown completed.
+[end]
+[start] [INFO] [2026-01-20 13:18:58.125] Starting EmployeeManagementSystemApplication using Java 17.0.12 with PID 15176 (E:\MINE\Employee_Management_System\Employee_Management_System\target\classes started by frnav in E:\MINE\Employee_Management_System\Employee_Management_System)
+[end]
+[start] [INFO] [2026-01-20 13:18:58.125] No active profile set, falling back to 1 default profile: "default"
+[end]
+[start] [INFO] [2026-01-20 13:18:58.251] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[end]
+[start] [INFO] [2026-01-20 13:18:58.268] Finished Spring Data repository scanning in 16 ms. Found 5 JPA repository interfaces.
+[end]
+[start] [INFO] [2026-01-20 13:18:58.386] Tomcat initialized with port 8080 (http)
+[end]
+[start] [INFO] [2026-01-20 13:18:58.387] Initializing ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.388] Starting service [Tomcat]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.388] Starting Servlet engine: [Apache Tomcat/11.0.14]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.413] Root WebApplicationContext: initialization completed in 286 ms
+[end]
+[start] [INFO] [2026-01-20 13:18:58.451] HHH000204: Processing PersistenceUnitInfo [name: default]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.473] No LoadTimeWeaver setup: ignoring JPA class transformer
+[end]
+[start] [INFO] [2026-01-20 13:18:58.474] HikariPool-3 - Starting...
+[end]
+[start] [INFO] [2026-01-20 13:18:58.507] HikariPool-3 - Added connection oracle.jdbc.driver.T4CConnection@22bb83df
+[end]
+[start] [INFO] [2026-01-20 13:18:58.507] HikariPool-3 - Start completed.
+[end]
+[start] [WARN] [2026-01-20 13:18:58.512] HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[end]
+[start] [WARN] [2026-01-20 13:18:58.514] HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+[end]
+[start] [INFO] [2026-01-20 13:18:58.514] HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@host.docker.internal:1521/orclpdb]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 21.3
+	Default catalog/schema: undefined/EXIMTRX
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[end]
+[start] [INFO] [2026-01-20 13:18:58.579] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[end]
+[start] [INFO] [2026-01-20 13:18:58.727] Initialized JPA EntityManagerFactory for persistence unit 'default'
+[end]
+[start] [WARN] [2026-01-20 13:18:58.839] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[end]
+[start] [INFO] [2026-01-20 13:18:58.843] Adding welcome page: class path resource [static/index.html]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.892] Starting ProtocolHandler ["http-nio-8080"]
+[end]
+[start] [INFO] [2026-01-20 13:18:58.896] Tomcat started on port 8080 (http) with context path '/'
+[end]
+[start] [INFO] [2026-01-20 13:18:58.899] Started EmployeeManagementSystemApplication in 0.798 seconds (process running for 370.417)
+[end]
+[start] [INFO] [2026-01-20 13:18:58.900] Condition evaluation unchanged
+[end]
+[start] [INFO] [2026-01-20 13:19:06.803] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 13:19:06.804] Initializing Servlet 'dispatcherServlet'
+[end]
+[start] [INFO] [2026-01-20 13:19:06.804] Completed initialization in 0 ms
+[end]
+[start] [DEBUG] [2026-01-20 13:19:06.922] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.id=?
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.928] binding parameter (1:INTEGER) <- [27]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 13:19:06.959] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 13:21:40.736] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    where
+        u1_0.id=?
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.736] binding parameter (1:INTEGER) <- [27]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.738] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.739] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.739] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.739] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.739] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.739] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.739] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 13:21:40.739] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 13:22:14.832] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.835] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.835] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.835] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.835] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.836] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.836] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.836] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.836] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.836] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.837] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.837] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.837] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.837] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.838] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.838] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.838] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.838] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.838] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.838] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.839] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.839] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.839] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.839] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.839] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.839] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.840] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.840] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.840] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.841] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.841] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.841] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.841] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.841] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.841] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.842] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 13:22:14.842] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 13:22:30.725] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.732] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.732] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.732] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.732] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.732] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.732] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.732] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.733] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.734] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.735] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.735] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.735] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.735] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.735] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 13:22:30.735] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [WARN] [2026-01-20 14:42:43.897] HikariPool-3 - Thread starvation or clock leap detected (housekeeper delta=1h5m45s11ms110µs900ns).
+[end]
+[start] [DEBUG] [2026-01-20 15:09:44.554] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.557] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.558] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.559] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.559] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.559] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.559] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.559] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.559] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.559] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.560] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.561] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.563] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.563] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.563] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.563] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.563] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.563] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.563] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:09:44.564] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 15:12:25.594] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.595] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.596] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.598] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.599] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.600] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:12:25.600] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 15:14:19.374] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.376] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.376] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.377] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.377] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.377] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.377] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.377] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.377] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.377] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.378] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.379] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.380] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.380] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:14:19.380] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 15:14:59.410] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.415] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.415] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.415] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.415] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.415] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.415] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.416] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.417] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.417] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.417] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.417] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.417] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.417] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.418] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.419] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.419] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.419] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.419] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.419] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:14:59.419] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [DEBUG] [2026-01-20 15:19:41.974] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.979] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.980] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.981] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.981] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.981] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.981] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.981] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.981] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.981] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.982] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.983] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:19:41.984] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:19:41.996] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:19:41.997] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:19:42.017] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.018] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.018] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.032] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:19:42.065] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:19:42.067] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [WARN] [2026-01-20 15:19:42.085] Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+[end]
+[start] [DEBUG] [2026-01-20 15:21:37.808] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.812] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.812] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.813] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.814] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:21:37.815] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:21:39.142] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:21:39.142] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:21:39.146] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.147] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.147] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.148] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.149] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.149] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.149] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.152] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.152] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.152] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.152] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.152] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:21:39.153] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:21:39.156] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 15:29:03.250] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.252] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.253] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.254] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.255] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.255] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.255] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.255] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.256] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:29:03.851] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:29:03.852] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:29:03.855] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.856] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.856] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.857] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.858] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:29:03.860] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:29:03.862] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 15:38:01.518] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.520] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.521] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.521] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.522] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.522] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.522] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.522] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.522] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.522] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.523] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.524] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:38:01.525] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:38:02.160] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:38:02.160] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:38:02.164] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.164] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.164] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.166] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.167] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.167] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.167] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.167] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.167] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.168] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.168] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.168] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:38:02.170] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:38:02.172] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 15:40:35.020] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.023] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.023] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.023] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.023] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.023] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.023] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.024] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.024] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.024] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.024] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.024] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.025] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.026] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.027] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.027] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.027] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.027] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.027] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.027] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:40:35.637] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:40:35.637] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:40:35.641] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.642] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.642] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.643] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.645] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:40:35.647] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:40:35.649] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 15:40:47.351] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.352] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.353] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.354] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:40:47.355] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:40:48.658] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:40:48.658] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:40:48.661] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.662] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.662] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.665] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:40:48.670] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:40:48.671] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 15:42:52.860] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.862] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.863] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.864] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:42:52.865] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:42:53.388] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:42:53.389] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:42:53.392] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.393] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.393] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.394] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.394] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.394] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.394] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.395] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.395] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.395] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.395] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.395] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:42:53.397] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:42:53.398] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 15:43:52.132] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.134] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.135] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.136] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:43:52.673] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:43:52.673] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:43:52.677] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.677] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.677] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.679] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.680] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:43:52.683] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:43:52.685] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 15:51:44.613] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.616] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.617] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.617] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.617] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.617] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.617] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.618] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.619] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 15:51:44.620] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 15:51:45.078] Info log message
+[end]
+[start] [ERROR] [2026-01-20 15:51:45.078] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 15:51:45.080] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.081] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.081] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.082] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.083] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 15:51:45.086] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 15:51:45.088] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 16:01:57.920] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.923] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.924] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.925] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.926] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.926] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 16:01:57.926] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 16:01:58.740] Info log message
+[end]
+[start] [ERROR] [2026-01-20 16:01:58.741] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 16:01:58.743] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.743] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.744] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.745] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 16:01:58.747] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 16:01:58.749] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 16:02:59.752] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.755] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.756] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.757] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.757] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 16:02:59.758] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 16:03:00.323] Info log message
+[end]
+[start] [ERROR] [2026-01-20 16:03:00.323] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 16:03:00.327] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.328] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.328] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.330] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 16:03:00.333] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 16:03:00.334] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [DEBUG] [2026-01-20 16:03:18.796] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.798] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.799] extracted value (1:INTEGER) -> [27]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (2:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (3:VARCHAR) -> [sitadeviparupalli@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (4:VARCHAR) -> [$2a$10$mTGlh32GYBnx4SsYWcM2JeaMN9NOaV2EbMsBN4ozO5acxB/i4OeaW]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (7:TIMESTAMP) -> [2026-01-06T15:24:38.506218800]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (8:VARCHAR) -> [Sirisha]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.800] extracted value (1:INTEGER) -> [30]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (2:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (3:VARCHAR) -> [venumadhav9160@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (4:VARCHAR) -> [$2a$10$Do3I8hiKwDF60lCWD8UH4u72Le1iDVUh2g53pSaDm2Xgisbj1UJE.]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (7:TIMESTAMP) -> [2026-01-06T15:29:57.098236]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (8:VARCHAR) -> [Venu]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (1:INTEGER) -> [32]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (2:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (3:VARCHAR) -> [Tagore@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (4:VARCHAR) -> [$2a$10$pJCEWVzykLguWlYM3Rb4SexyYjlcpzvnzvoZ35GlYpyYPgZjF7taq]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (6:VARCHAR) -> [Admin]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (7:TIMESTAMP) -> [2026-01-07T13:19:51.007101300]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (8:VARCHAR) -> [Tagore]
+[end]
+[start] [TRACE] [2026-01-20 16:03:18.801] extracted value (9:INTEGER) -> [0]
+[end]
+[start] [INFO] [2026-01-20 16:03:19.345] Info log message
+[end]
+[start] [ERROR] [2026-01-20 16:03:19.345] Error log message
+[end]
+[start] [DEBUG] [2026-01-20 16:03:19.350] 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.profile_pic,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.user_name,
+        u1_0.version 
+    from
+        user_table u1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.351] binding parameter (1:INTEGER) <- [0]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.351] binding parameter (2:INTEGER) <- [1]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.352] extracted value (1:INTEGER) -> [31]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (2:TIMESTAMP) -> [2026-01-06T16:17:23.621362300]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (3:VARCHAR) -> [frnaveen53@gmail.com]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (4:VARCHAR) -> [$2a$10$MEHOe5t90yNgSifKtJrVi.T4fBfCa1OOJ2GDWA.yWolBnorbPVs9y]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (5:VARCHAR) -> [null]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (6:VARCHAR) -> [Employee]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (7:TIMESTAMP) -> [2026-01-07T16:10:12.373952400]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (8:VARCHAR) -> [Naveen]
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.353] extracted value (9:INTEGER) -> [9]
+[end]
+[start] [DEBUG] [2026-01-20 16:03:19.355] 
+    select
+        count(u1_0.id) 
+    from
+        user_table u1_0
+[end]
+[start] [TRACE] [2026-01-20 16:03:19.358] extracted value (1:BIGINT) -> [4]
+[end]
+[start] [WARN] [2026-01-20 16:59:16.449] HikariPool-3 - Thread starvation or clock leap detected (housekeeper delta=5m18s305ms807µs100ns).
+[end]
+[start] [WARN] [2026-01-20 17:04:58.156] HikariPool-3 - Thread starvation or clock leap detected (housekeeper delta=1m11s605ms33µs400ns).
+[end]
+[start] [WARN] [2026-01-20 17:20:37.802] HikariPool-3 - Thread starvation or clock leap detected (housekeeper delta=9m39s529ms994µs600ns).
+[end]
+[start] [WARN] [2026-01-20 17:32:36.056] HikariPool-3 - Thread starvation or clock leap detected (housekeeper delta=6m58s179ms405µs200ns).
+[end]
