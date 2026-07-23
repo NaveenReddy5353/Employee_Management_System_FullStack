@@ -10,4 +10,5 @@ import com.example.Employee_Management.Model.Task;
 @Repository
 public interface TaskRepository extends JpaRepository<Task, Long> {
 	List<Task> findByUserId(int userId);
+	//List<Task> findTasks();
 }

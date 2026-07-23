@@ -1,9 +1,9 @@
 package com.example.Employee_Management.Model;
 
 public class UserCreateDto {
-	public String username;
-    public String password;
-    public String role;
+	private String username;
+    private String password;
+    private String role;
     private String email;
 	public UserCreateDto(String username, String password, String role, String email) {
 		super();

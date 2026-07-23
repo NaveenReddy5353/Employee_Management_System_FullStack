@@ -1,0 +1,13 @@
+Dear User,
+
+Your OTP for password reset is: {{OTP}}
+
+This OTP is valid for 5 minutes.
+
+Please also fill the following Google Form if required:
+{{FORM_LINK}}
+
+If you did not request this, please ignore this email.
+
+Regards,
+Employee Management System

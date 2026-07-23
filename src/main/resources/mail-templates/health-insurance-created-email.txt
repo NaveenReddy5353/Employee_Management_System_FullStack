@@ -1,0 +1,21 @@
+Hello {{NAME}},
+
+Your Health Insurance has been successfully created in FInstack Solutions Organisation.
+
+Below are your insurance details:
+
+Health ID: {{HEALTH_ID}}
+Name:      {{NAME}}
+Age:       {{AGE}}
+Gender:    {{GENDER}}
+
+Nominee Details:
+   Name:         {{NOMINEE_NAME}}
+   Relationship: {{NOMINEE_RELATIONSHIP}}
+   Contact:      {{NOMINEE_CONTACT}}
+
+Please keep your Health ID safe. You will need it for any future updates or insurance claims.
+
+Regards,
+HR & Benefits Team
+FInstack Solutions

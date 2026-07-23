@@ -14,7 +14,8 @@ import com.example.Employee_Management.Model.User;
 public interface EmpRepository extends JpaRepository<User, Integer> {
 	Optional<User> findByUsername(String username);
 	List<User> findByRole(String role);
-	
+	String findRoleByUsername(String username);
+
 	  @Query("SELECT u.id FROM User u WHERE u.username = :username")
 	    Long findIdByUsername(@Param("username") String username);
 	  

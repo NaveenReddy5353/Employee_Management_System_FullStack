@@ -32,6 +32,9 @@ import com.itextpdf.text.pdf.PdfPCell;
 import com.itextpdf.text.pdf.PdfPTable;
 import com.itextpdf.text.pdf.PdfWriter;
 
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
 @Service
 public class HolidayService {
 
@@ -39,25 +42,27 @@ public class HolidayService {
 	private HolidayRepository holidayRepository;
 
 	public List<Holiday> getAllHolidays() {
-		System.out.println("loading holidays onload of button....");
 		return holidayRepository.findAll();
 	}
 
 	public Holiday addHoliday(Holiday holiday) {
-		System.out.println("updating holidays..");
+		log.info("Adding new holiday: name={}, date={}", holiday.getHolidayName(), holiday.getHolidayDate());
 		holiday.setCreatedAt(LocalDateTime.now());
 		return holidayRepository.save(holiday);
 	}
 
 	public ResponseEntity<String> deleteHoliday(Long id) {
+		log.info("Deleting holiday with id={}", id);
 		holidayRepository.deleteById(id);
 		return ResponseEntity.ok("Holiday deleted successfully");
 	}
 
 	public void updateHoliday(Long id, Holiday updated) {
-		Holiday existing = holidayRepository.findById(id).orElseThrow(() -> new RuntimeException("Holiday not found"));
-		System.out.println("existing.... " + existing);
-		System.out.println("updated data  " + updated.getHolidayDate());
+		log.info("Updating holiday with id={}", id);
+		Holiday existing = holidayRepository.findById(id).orElseThrow(() -> {
+			log.error("Holiday not found for id={}", id);
+			return new RuntimeException("Holiday not found");
+		});
 		existing.setHolidayName(updated.getHolidayName());
 		existing.setHolidayDate(updated.getHolidayDate());
 		existing.setApplicableFor(updated.getApplicableFor());

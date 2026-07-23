@@ -1,0 +1,11 @@
+Hello {{USERNAME}},
+
+Your account has been created successfully in FInstack Solutions Organisation.
+
+Role: {{ROLE}}
+Temporary Password: {{PASSWORD}}
+
+You can login with the provided credentials and can change your password after login.
+
+Regards,
+Admin Team

@@ -24,13 +24,15 @@ import com.example.Employee_Management.Model.User;
 import com.example.Employee_Management.Repository.EmpRepository;
 
 import jakarta.mail.internet.MimeMessage;
+import lombok.extern.slf4j.Slf4j;
 
+@Slf4j
 @Service
 public class PayslipService {
 
 	@Autowired
 	private JavaMailSender mailSender;
-	
+
 	@Autowired
 	private EmpRepository empRepository;
 
@@ -57,7 +59,6 @@ public class PayslipService {
 		LocalDate now = LocalDate.now();
 		String monthFormatted = now.format(DateTimeFormatter.ofPattern("yyyy_MM"));
 		String monthName = now.format(DateTimeFormatter.ofPattern("MMMM yyyy"));
-		System.out.println("===== Payslip Mailer Started for " + monthName + " =====");
 		List<User> employees = employeeService.getAllEmployees();
 		File folder = new File(payslipFolder);
 		if (!folder.exists())
@@ -67,28 +68,24 @@ public class PayslipService {
 				String baseName = testMode ? emp.getUsername() : emp.getEmail();
 				String filename = sanitizeFilename(baseName) + "_" + monthFormatted + ".pdf";
 				File pdf = new File(folder, filename);
-				System.out.println("Generating payslip for: " + emp.getUsername() + " (" + emp.getEmail() + ")");
-				System.out.println("Output File: " + pdf.getAbsolutePath());
 				generatePayslipFromTemplate(emp, pdf, monthName);
 				sendEmailWithAttachment(emp, pdf, monthName);
-				System.out.println("✅ Sent payslip to: " + emp.getEmail());
 			} catch (Exception e) {
-				System.err.println("❌ Failed for " + emp.getEmail() + ": " + e.getMessage());
-				e.printStackTrace();
+				log.error("Failed to send payslip for email={}", emp.getEmail(), e);
 			}
 		}
-		System.out.println("===== Payslip Mailer Completed for " + monthName + " =====");
 		return null;
 	}
 
 	private void sendEmailWithAttachment(User emp, File pdf, String monthName) throws Exception {
 		MimeMessage message = mailSender.createMimeMessage();
 		MimeMessageHelper helper = new MimeMessageHelper(message, true);
-		if (testMode && testEmail != null && !testEmail.isEmpty()) {
-			helper.setTo(testEmail);
-			System.out.println("📩 Test mode active. Sending to: " + testEmail);
-		} else {
+		if (emp.getEmail() != null && !emp.getEmail().isEmpty()) {
 			helper.setTo(emp.getEmail());
+			log.info("Sending payslip mail to email={}", emp.getEmail());
+		} else {
+			helper.setTo(testEmail);
+			log.info("Test mode active. Sending payslip mail to testEmail={}", testEmail);
 		}
 		helper.setSubject("Payslip for " + monthName);
 		String body = "Dear " + emp.getUsername() + ",\n\n" + "Please find attached your payslip for " + monthName
@@ -110,7 +107,7 @@ public class PayslipService {
 					true, true)) {
 				cs.beginText();
 				cs.setFont(PDType1Font.HELVETICA_BOLD, 12);
-				cs.newLineAtOffset(120, 650); // adjust position based on template
+				cs.newLineAtOffset(120, 650);
 				cs.showText(emp.getUsername());
 				cs.endText();
 				cs.beginText();
@@ -125,6 +122,7 @@ public class PayslipService {
 				cs.endText();
 				cs.close();
 			}
+			document.setAllSecurityToBeRemoved(true);
 			document.save(outputPdf);
 			document.close();
 		}
@@ -141,8 +139,8 @@ public class PayslipService {
 		Optional<User> userOpt = empRepository.findById(id);
 		if (userOpt.isPresent()) {
 			user = userOpt.get();
-			mail = user.getEmail();	
-			username= user.getUsername();
+			mail = user.getEmail();
+			username = user.getUsername();
 		}
 		LocalDate now = LocalDate.now();
 		String monthFormatted = now.format(DateTimeFormatter.ofPattern("yyyy_MM"));
@@ -155,11 +153,9 @@ public class PayslipService {
 		File pdf = new File(folder, filename);
 		if (!folder.exists())
 			folder.mkdirs();
-		System.out.println("Generating payslip for: " + user.getUsername() + " (" + user.getEmail() + ")");
-		System.out.println("Output File: " + pdf.getAbsolutePath());
 		generatePayslipFromTemplate(user, pdf, monthName);
 		sendEmailWithAttachment(user, pdf, monthName);
-		System.out.println("✅ Sent payslip to: " + user.getEmail());
+		log.info("Successfully sent payslip to email={}", user.getEmail());
 		return null;
 	}
 }

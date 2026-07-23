@@ -16,26 +16,29 @@ import org.springframework.stereotype.Component;
 
 import com.example.Employee_Management.Model.User;
 
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
 @Component
 public class ExcelReader {
 
     public List<User> readEmployees(String filePath) {
         List<User> employees = new ArrayList<>();
-        System.out.println("employeesemployees ...."+employees);
-        System.out.println("filePath ...."+filePath);
+        log.debug("Initial employees list size={}", employees.size());
+        log.debug("Reading employees from filePath={}", filePath);
         File f = new File(filePath);
         if (!f.exists()) {
-            System.out.println("Employee Excel not found at: " + filePath);
+            log.warn("Employee Excel not found at: {}", filePath);
             return employees;
         }
 
         try (FileInputStream fis = new FileInputStream(f);
              Workbook workbook = new XSSFWorkbook(fis)) {
-        	System.out.println("workbook ...."+workbook);
+            log.debug("Loaded workbook={}", workbook);
             Sheet sheet = workbook.getSheetAt(0);
-            System.out.println("sheet ...."+sheet);
+            log.debug("Loaded sheet={}", sheet);
             Iterator<Row> rows = sheet.iterator();
-            System.out.println("rows ...."+rows);
+            log.debug("Iterating rows={}", rows);
 
             // If header exists, skip it if first row contains 'Name' or 'Email'
             if (rows.hasNext()) {
@@ -66,7 +69,7 @@ public class ExcelReader {
             }
 
         } catch (Exception e) {
-            System.err.println("Error reading Excel: " + e.getMessage());
+            log.error("Error reading Excel file: {}", filePath, e);
         }
         return employees;
     }
