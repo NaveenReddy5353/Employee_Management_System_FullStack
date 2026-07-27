@@ -28,7 +28,7 @@ import lombok.extern.slf4j.Slf4j;
 @RestController
 @RequestMapping("/health-insurance")
 @CrossOrigin(origins = "http://localhost:4200")
-public class HealthInsuranceController {
+public class HealthInsuranceController { 
 
 	@Autowired
 	private HealthInsuranceService insuranceService;
