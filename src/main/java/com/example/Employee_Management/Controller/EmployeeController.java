@@ -70,7 +70,7 @@ import lombok.extern.slf4j.Slf4j;
 @RequestMapping({ "/myRole", "/export-lc" })
 @CrossOrigin(origins = "http://localhost:4200")
 @RestControllerAdvice
-public class EmployeeController {
+public class EmployeeController { 
 	@Autowired
 	private final EmpRepository empRepository;
 
