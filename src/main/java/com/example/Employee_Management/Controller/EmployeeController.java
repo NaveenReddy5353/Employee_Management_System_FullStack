@@ -101,7 +101,7 @@ public class EmployeeController {
 	@Value("${mobileNum}")
 	private String mobileNum;
 
-	public EmployeeController(EmpRepository empRepository, LaptopDataRepository laptopRepo) {
+	public EmployeeController(EmpRepository empRepository, LaptopDataRepository laptopRepo, LLMService llmService) {
 		this.empRepository = empRepository;
 		this.laptopRepo = laptopRepo;
 		this.otpRepository = null;
